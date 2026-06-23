@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Package box body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,38 L54,22 L86,38 L86,74 L54,90 L22,74 Z" />
+
+    <!-- Package top face (lighter) -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M22,38 L54,54 L86,38 L54,22 Z" />
+
+    <!-- Package left face (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,38 L22,74 L54,90 L54,54 Z" />
+
+    <!-- Package right face (light orange) -->
+    <path
+        android:fillColor="#FFCCAA"
+        android:pathData="M86,38 L86,74 L54,90 L54,54 Z" />
+
+    <!-- Center stripe on top -->
+    <path
+        android:fillColor="#F57C20"
+        android:pathData="M54,22 L54,54 M38,30 L70,46"
+        android:strokeColor="#F57C20"
+        android:strokeWidth="3" />
+
+    <!-- Ribbon horizontal on top face -->
+    <path
+        android:fillColor="#F57C20"
+        android:pathData="M38,30 L70,46"
+        android:strokeColor="#F57C20"
+        android:strokeWidth="3" />
+
+    <!-- Ribbon vertical on top face -->
+    <path
+        android:fillColor="#F57C20"
+        android:pathData="M54,22 L54,54"
+        android:strokeColor="#F57C20"
+        android:strokeWidth="3" />
+
+    <!-- Speed arrow overlay -->
+    <path
+        android:fillColor="#F57C20"
+        android:pathData="M42,60 L62,60 L55,54 L66,60 L55,66 L62,60 Z" />
+</vector>

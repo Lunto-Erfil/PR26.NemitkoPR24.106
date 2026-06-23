@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="oech_orange">#FFF57C20</color>
+    <color name="oech_orange_dark">#FFBF5F14</color>
+    <color name="oech_background">#FFF8F9FA</color>
+</resources>

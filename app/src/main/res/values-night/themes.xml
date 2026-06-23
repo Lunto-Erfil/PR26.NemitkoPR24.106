@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Pr26" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/oech_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>
